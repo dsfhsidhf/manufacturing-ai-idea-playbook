@@ -1,0 +1,1 @@
+1e8ae47a4142e6ea38d2bce92b5b97cb99494b6ed3671971ab21d764727c6475  dist/manufacturing-ai-idea-playbook-1.0.0.zip

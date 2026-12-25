@@ -1,0 +1,16 @@
+{
+  "name": "manufacturing-ai-idea-playbook",
+  "version": "1.0.0",
+  "description": "制造业 AI 落地 · 创意孵化第一季（开源）：20 条可试验的创意卡 + 落地评审 + 红队事前验尸方法 + DSH Agent preset。",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "dsfhsidhf",
+  "repository": { "type": "git", "url": "https://github.com/dsfhsidhf/manufacturing-ai-idea-playbook.git" },
+  "homepage": "https://github.com/dsfhsidhf/manufacturing-ai-idea-playbook#readme",
+  "bugs": { "url": "https://github.com/dsfhsidhf/manufacturing-ai-idea-playbook/issues" },
+  "keywords": ["deepseek-harness", "dsh-plugin", "manufacturing-ai", "idea-generation", "red-team", "pre-mortem", "agent-preset", "creative-incubation"],
+  "files": ["docs", "data", "screenshots", "dsh", "index.js", "README.md", "LICENSE", "CHANGELOG.md"],
+  "engines": { "dsh": ">=0.3.0-rc.5" },
+  "dsh": { "bundle": { "patch": "./dsh/cordis.patch.yml" } }
+}
